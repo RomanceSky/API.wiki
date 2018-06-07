@@ -48,14 +48,32 @@ ReturnMessage	Response message
 ```
 Headers
 
-Content-Type: application/json
+'Accept': 'application/json'
+'Authorization': Token {token}
 
+{   
+    "id": "11",
+    "username": "Sky",
+    "password": "lll123456",
+    "Salutation": "KK",
+    "Name": "memberno1",
+    "NRIC": "12345678",
+    "Email": "1171029932@qq.com",
+    "Gender": "M",
+    "DOB": "1987-03-01T00:00:00",
+    "MobileNo": "18773452783",
+    "InterestGroupLists"
+    "NotifyPost": false,
+    "NotifySMS": false,
+    "FirstName": "Li",
+    "LastName": "Carson",
+    "Printed": false,
+}
 ```
 **Response**
 
 ```
 Content-Type: application/json
-response
 {
     "ReturnStatus": "1",
     "ReturnMessage": "SUCCESS"
