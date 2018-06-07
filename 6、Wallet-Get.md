@@ -24,7 +24,6 @@ name                    membership's name
 parameter        description
 ReturnStatus	Response status code
 ReturnMessage	Response message
-id                wallet id
 name              membership's name	
 balance           balance
 ```
@@ -47,7 +46,8 @@ Content-Type: application/json
 {
     "ReturnStatus": "1",
     "ReturnMessage": "SUCCESS"
-    "": "",
+    "name": "charolim",
+    "balance": 0,
 }
 
 
