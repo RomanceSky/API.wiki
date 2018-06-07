@@ -52,16 +52,23 @@ Content-Type: application/json
             "Name": "memberno1",
             "NRIC": "12345678",
             "Email": "1171029932@qq.com",
-            "Gender": "M",  # 0: M, 1: F
+            "Gender": "M",  # 1: M, 2: F
 	    "DOB": "1987-03-01T00:00:00",
             "MobileNo": "18773452783",
             "InterestGroupLists": [{
-		"id":  "11"
-		"name":  "Dancing"
+		"id":  "11",
+		"name":  "Dancing",
             }
 	    ],
-         }
-     }
+            "nationality": [{
+		"id":  "11",
+		"name":  "China",
+            }
+	    ],
+           "level": 1,
+           "ContactNo": 18737477373,
+           "JoinDate": "1987-03-01T00:00:00",
+           "company": "天河公司",
            "NotifyPost": false,
            "NotifySMS": false,
            "FirstName": "Li",
@@ -70,11 +77,22 @@ Content-Type: application/json
            "Points": 10,
            "order_count": 1,
            "lastupdatetime": "2018-05-24T12:38:48",
-           "default_address_id": {
-               "": ,
-               "": ,
+           "default_address": {
+               "id": 2,
+               "postcode": "postcode333",
+               "block": "天河区",
+               "street": "兴华街道",
+               "building": "天和苑楼",
+               "unit": "01号单元",
+               "address": "天河区兴华街道天和苑楼01号单元405号",
+            }
+           "role": {
+               "id": 2,
+               "name": "Admin",# 1: Admin, 2: Pos, 3: Membership, 4: Anonymous
+            } 
+          
         }
-           
+     }
 }
 
 
