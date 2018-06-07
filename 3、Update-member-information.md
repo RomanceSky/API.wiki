@@ -80,7 +80,7 @@ Content-Type: application/json
     "MemberLists": {
         "MemberInfo": {
 	    "id": "11",
-            "username": "Sky",
+            "username": "TT",
             "password": "lll123456",
             "Salutation": "KK",
             "Name": "memberno1",
