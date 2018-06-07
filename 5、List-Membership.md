@@ -52,7 +52,7 @@ Content-Type: application/json
             "Name": "memberno1",
             "NRIC": "12345678",
             "Email": "1171029932@qq.com",
-    	    "Gender": "M",
+            "Gender": "M",  # 0: M, 1: F
 	    "DOB": "1987-03-01T00:00:00",
             "MobileNo": "18773452783",
             "InterestGroupLists": [{
