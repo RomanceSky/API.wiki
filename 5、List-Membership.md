@@ -13,9 +13,11 @@
 
 
 **c、Request parameter description**
+```
 parameter        description
 id                 membership_id
 name               name
+```
 **d、Response parameter description**
 
 ```
