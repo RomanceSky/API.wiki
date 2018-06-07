@@ -4,7 +4,7 @@
 
 **a、Function Description**
 
-`5、List membershipl information after login`
+`List membershipl information after login`
 
 
 **b、Interface URL**
