@@ -71,14 +71,13 @@ response
     	    "Gender": "M",
 	    "DOB": "1987-03-01T00:00:00",
             "MobileNo": "18773452783",
-            "InterestGroupLists": [
-            {
+            "InterestGroupLists": [{
 		"id":  "11"
 		"name":  "Dancing"
             }
-	    ]
-        }
-    }
+	    ],
+         }
+     }
            "NotifyPost": false,
            "NotifySMS": false,
            "FirstName": "Li",
