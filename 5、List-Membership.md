@@ -1,1 +1,82 @@
-w
+# 一、APP interface
+
+### 5、List Membership
+
+**a、Function Description**
+
+`5、List membershipl information after login`
+
+
+**b、Interface URL**
+
+`POST /api/v0.1/app/membership/list/HTTP/1.1`
+
+
+**c、Request parameter description**
+parameter        description
+id                 membership_id
+name               name
+**d、Response parameter description**
+
+```
+parameter        description
+ReturnStatus	Response status code
+ReturnMessage	Response message
+```
+**e、Example**
+
+**Request**
+
+`POST  /api/v0.1/app/membership/login/HTTP/1.1`
+
+```
+Headers
+
+'Accept': 'application/json'
+'Authorization': Token {token}
+
+```
+**Response**
+
+```
+Content-Type: application/json
+{
+    "ReturnStatus": "1",
+    "ReturnMessage": "SUCCESS"
+    "MemberLists": {
+        "MemberInfo": {
+	    "id": "11",
+            "username": "Sky",
+            "password": "lll123456",
+            "Salutation": "KK",
+            "Name": "memberno1",
+            "NRIC": "12345678",
+            "Email": "1171029932@qq.com",
+    	    "Gender": "M",
+	    "DOB": "1987-03-01T00:00:00",
+            "MobileNo": "18773452783",
+            "InterestGroupLists": [{
+		"id":  "11"
+		"name":  "Dancing"
+            }
+	    ],
+         }
+     }
+           "NotifyPost": false,
+           "NotifySMS": false,
+           "FirstName": "Li",
+           "LastName": "Carson",
+           "Printed": false,
+           "Points": 10,
+           "order_count": 1,
+           "lastupdatetime": "2018-05-24T12:38:48",
+           "default_address_id": {
+               "": ,
+               "": ,
+        }
+           
+}
+
+
+
+```
