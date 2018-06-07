@@ -9,7 +9,7 @@
 
 **b、Interface URL**
 
-`POST /api/v0.1/app/membership/list/HTTP/1.1`
+`GET /api/v0.1/app/membership/list/HTTP/1.1`
 
 
 **c、Request parameter description**
@@ -27,7 +27,7 @@ ReturnMessage	Response message
 
 **Request**
 
-`POST  /api/v0.1/app/membership/login/HTTP/1.1`
+`GET  /api/v0.1/app/membership/login/HTTP/1.1`
 
 ```
 Headers
