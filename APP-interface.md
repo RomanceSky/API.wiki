@@ -49,7 +49,7 @@ Body
 Content-Type: application/json
 {
     "ReturnStatus": "1",
-    "ReturnMessage": "SUCCESS"
+    "ReturnMessage": "SUCCESS",
 }
 
 ```
