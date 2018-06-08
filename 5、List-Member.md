@@ -154,7 +154,7 @@ Content-Type: application/json
 {
     "ReturnStatus": "1",
     "ReturnMessage": "SUCCESS"
-    "MemberLists": {
+    "MemberLists": [{
         "MemberInfo": {
 	    "id": "11",
             "username": "Sky",
@@ -195,7 +195,7 @@ Content-Type: application/json
           
            "role": {
                "id": 2,
-               "name": "Admin",# 1: Admin, 2: Pos, 3: Membership, 4: Anonymous
+               "name": 1, # 0: Admin, 1: Pos, 2: Member, 3: Anonymous
             } 
            "membership": {
                "id": 2,
@@ -204,7 +204,7 @@ Content-Type: application/json
         }
      }
 }
-
+]
 
 
 ```
