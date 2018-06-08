@@ -14,16 +14,30 @@
 
 **c、Request parameter description**
 ```
-parameter        description
-id                 membership_id
-name               name
+
 ```
 **d、Response parameter description**
 
 ```
 parameter        description
 ReturnStatus	Response status code
+RequestTime	Response time
+ResponseTime    Response time
+Salutation	Salutation
+Name	        Name
+NRIC            NRIC
+Email	        Email
+Gender	        Gender
+DOB             DOB
+Nationality	Nationality
+Block           Block
+Level           Level
+Unit	        Unit
+Street	        Street
+Street        description
+ReturnStatus	Response status code
 ReturnMessage	Response message
+
 ```
 **e、Example**
 
