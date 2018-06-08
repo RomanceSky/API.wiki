@@ -106,9 +106,31 @@ LuckyDrawConversionPtsUsageType  LuckyDrawConversionPtsUsageType
 LuckyDrawConversionRate          LuckyDrawConversionRate          
 SpentQuotaIncreasementExpiredOn  SpentQuotaIncreasementExpiredOn                     
 SpentQuotaIncreasement           SpentQuotaIncreasement
-        PickupDate                    PickupDate            
-    BringFwdTierNett
-
+        PickupDate               PickupDate            
+        CurrentRCNettSpent	 CurrentRCNettSpent      
+        CMCEarnedPoints	         CMCEarnedPoints   
+        CRCEarnedPoints          CRCEarnedPoints        
+        CurrentTierNett          CurrentTierNett
+        CurrentTierAmt	         CurrentTierAmt 
+        BringFwdTierNett         BringFwdTierNett         
+        BringFwdTierAmt          BringFwdTierAmt  
+        BringFwdTierExpiry	 BringFwdTierExpiry     
+        BringFwdTierStartDate    BringFwdTierStartDate    
+ExtendedTierAnniversaryEndDate    ExtendedTierAnniversaryEndDate    
+        CurrentTierAmt	         CurrentTierAmt 
+MembershipMovementHistory
+    MembershipType   MembershipType
+    CardNo           CardNo
+    MovementType     MovementType
+    From             From
+    To               To
+    ChangedOn        ChangedOn
+TierAnniversaryStartDate TierAnniversaryStartDate
+TierAnniversaryEndDate   TierAnniversaryEndDate
+OldTierAnniversaryStartDate  OldTierAnniversaryStartDate
+OldTierAnniversaryEndDate  OldTierAnniversaryEndDate
+Membership
+   level              the level of membership             
 
 ```
 **e、Example**
