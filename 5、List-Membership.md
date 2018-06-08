@@ -19,24 +19,90 @@
 **d、Response parameter description**
 
 ```
-parameter        description
-ReturnStatus	Response status code
-RequestTime	Response time
-ResponseTime    Response time
-Salutation	Salutation
-Name	        Name
-NRIC            NRIC
-Email	        Email
-Gender	        Gender
-DOB             DOB
-Nationality	Nationality
-Block           Block
-Level           Level
-Unit	        Unit
-Street	        Street
-Street        description
-ReturnStatus	Response status code
-ReturnMessage	Response message
+parameter                    description
+ReturnStatus	        Response status code
+RequestTime	        Response time
+ResponseTime            Response time
+Salutation	        Salutation
+Name	                Name
+NRIC                    NRIC
+Email	                Email
+Gender	                Gender
+DOB                     DOB
+Nationality	        Nationality
+Block                   Block
+Level                   Level
+Unit	                Unit
+Street	                Street
+Building                Building
+PostalCode	        PostalCode
+Country	                Country
+Address1                Address2
+Address2	        Address2
+Address3	        Address3
+ResponseTime            Response time
+ContactNo	        ContactNo
+MobileNo	        MobileNo
+FaxNo                   FaxNo
+ReferrerCode	        ReferrerCode        
+FacebookID	        FacebookID       
+FacebookName            FacebookName         
+FacebookPhotoLink       FacebookPhotoLink
+FacebookToken           FacebookToken
+FacebookTokenExpiry     FacebookTokenExpiry      
+FullPhotoName	        FullPhotoName      
+Base64PhotoString	Base64PhotoString            
+PhotoLink               PhotoLink
+InterestGroupLists	InterestGroupLists       
+Country	                Country
+NotifyPost              NotifyPost
+NotifySMS               NotifySMS
+FirstName               FirstName
+LastName                LastName
+JoinDate                JoinDate
+CardLists
+    CardInfo
+        ReturnStatus	        Response status code
+        RequestTime	        Response time
+        ResponseTime            Response time
+        Salutation	        Salutation
+        Name	                Name
+        NRIC                    NRIC
+        Email	                Email
+        Gender	                Gender
+        DOB                     DOB
+        Nationality	        Nationality
+        Block                   Block
+        Level                   Level
+        Unit	                Unit
+        Street	                Street
+        Building                Building
+        PostalCode	        PostalCode
+        Country	                Country
+        Address1                Address2
+        Address2	        Address2
+        Address3	        Address3
+        ResponseTime            Response time
+        ContactNo	        ContactNo
+        MobileNo	        MobileNo
+        FaxNo                   FaxNo
+        ReferrerCode	        ReferrerCode        
+        FacebookID	        FacebookID       
+        FacebookName            FacebookName         
+        FacebookPhotoLink       FacebookPhotoLink
+        FacebookToken           FacebookToken
+        FacebookTokenExpiry     FacebookTokenExpiry      
+        FullPhotoName	        FullPhotoName      
+        Base64PhotoString	Base64PhotoString            
+        PhotoLink               PhotoLink
+        InterestGroupLists	InterestGroupLists       
+        Country	                Country
+        NotifyPost              NotifyPost
+        NotifySMS               NotifySMS
+        FirstName               FirstName
+        LastName                LastName
+        JoinDate                JoinDate
+        CardNo
 
 ```
 **e、Example**
