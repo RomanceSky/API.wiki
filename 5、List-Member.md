@@ -1,15 +1,15 @@
 # 一、APP interface
 
-### 5、List Membership
+### 5、List Member
 
 **a、Function Description**
 
-`List membershipl information after login`
+`List member information after login`
 
 
 **b、Interface URL**
 
-`GET /api/v0.1/app/membership/list/HTTP/1.1`
+`GET /api/v0.1/app/member/list/HTTP/1.1`
 
 
 **c、Request parameter description**
@@ -62,7 +62,7 @@ LastName                LastName
 JoinDate                JoinDate
 CardLists
     CardInfo
-        ReturnStatus	        Response status code
+        CardNo	        CardNo
         RequestTime	        Response time
         ResponseTime            Response time
         Salutation	        Salutation
