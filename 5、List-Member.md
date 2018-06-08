@@ -62,16 +62,16 @@ LastName                LastName
 JoinDate                JoinDate
 CardLists
     CardInfo
-        CardNo	        CardNo
-        RequestTime	        Response time
-        ResponseTime            Response time
-        Salutation	        Salutation
-        Name	                Name
-        NRIC                    NRIC
-        Email	                Email
-        Gender	                Gender
-        DOB                     DOB
-        Nationality	        Nationality
+        CardNo	              CardNo
+        MemberID	     MemberID        
+        PrintedName          PrintedName        
+        MembershipTypeCode   MembershipTypeCode	       
+        MembershipStatusCode MembershipStatusCode	                
+        MembershipPhoto      MembershipPhoto              
+        IssueDate	     IssueDate
+        EffectiveDate	     EffectiveDate      
+        ExpiryDate           ExpiryDate    
+         Nationality	        Nationality
         Block                   Block
         Level                   Level
         Unit	                Unit
