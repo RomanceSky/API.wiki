@@ -17,3 +17,5 @@ pos机上选择compaign，触发compaign接口？？？
 
 ```
 pos机对我们的需求——log
+
+将compaign需求转化为app需求文档的表格形式，或者是需求描述
