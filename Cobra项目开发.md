@@ -16,3 +16,4 @@ post compaign
 pos机上选择compaign，触发compaign接口？？？
 
 ```
+pos机对我们的需求——log
