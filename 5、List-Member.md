@@ -59,7 +59,8 @@ FacebookTokenExpiry     FacebookTokenExpiry
 FullPhotoName	        FullPhotoName      
 Base64PhotoString	Base64PhotoString            
 PhotoLink               PhotoLink
-InterestGroupLists	InterestGroupLists       
+InterestGroupLists
+    name      name       
 Country	                Country
 NotifyPost              NotifyPost
 NotifySMS               NotifySMS
@@ -170,11 +171,7 @@ Content-Type: application/json
 		"name":  "Dancing",
             }
 	    ],
-            "nationality": [{
-		"id":  "11",
-		"name":  "China",
-            }
-	    ],
+           "nationality": "China",
            "level": 1,
            "ContactNo": 18737477373,
            "JoinDate": "1987-03-01T00:00:00",
@@ -187,20 +184,23 @@ Content-Type: application/json
            "Points": 10,
            "order_count": 1,
            "lastupdatetime": "2018-05-24T12:38:48",
-           "default_address": {
-               "id": 2,
-               "postcode": "postcode333",
-               "block": "天河区",
-               "street": "兴华街道",
-               "building": "天和苑楼",
-               "unit": "01号单元",
-               "address": "天河区兴华街道天和苑楼01号单元405号",
-            }
+           "postcode": "postcode333",
+           "block": "天河区",
+           "street": "兴华街道",
+           "building": "天和苑楼",
+           "unit": "01号单元",
+           "address1": "天河区兴华街道天和苑楼01号单元405号",
+           "address2": "天河区兴华街道天和苑楼02号单元406号",
+           "address1": "天河区兴华街道天和苑楼03号单元407号",
+          
            "role": {
                "id": 2,
                "name": "Admin",# 1: Admin, 2: Pos, 3: Membership, 4: Anonymous
             } 
-          
+           "membership": {
+               "id": 2,
+               "level": 0,# 0: Black, 1: Gold            
+            } 
         }
      }
 }
