@@ -9,12 +9,18 @@
 
 **b、Interface URL**
 
-`GET /api/v0.1/app/member/list/HTTP/1.1`
+**GET** `/api/v0.1/app/member/list/HTTP/1.1`
 
 
 **c、Request parameter description**
-```
 
+**GET** `/api/v0.1/app/member/list/HTTP/1.1`
+
+```
+Headers:
+
+'Accept': 'application/json'
+'Content-Type': 'application/json'
 ```
 **d、Response parameter description**
 
@@ -71,38 +77,38 @@ CardLists
         IssueDate	     IssueDate
         EffectiveDate	     EffectiveDate      
         ExpiryDate           ExpiryDate    
-         Nationality	        Nationality
-        Block                   Block
-        Level                   Level
-        Unit	                Unit
-        Street	                Street
-        Building                Building
-        PostalCode	        PostalCode
-        Country	                Country
-        Address1                Address2
-        Address2	        Address2
-        Address3	        Address3
-        ResponseTime            Response time
-        ContactNo	        ContactNo
-        MobileNo	        MobileNo
-        FaxNo                   FaxNo
-        ReferrerCode	        ReferrerCode        
-        FacebookID	        FacebookID       
-        FacebookName            FacebookName         
-        FacebookPhotoLink       FacebookPhotoLink
-        FacebookToken           FacebookToken
-        FacebookTokenExpiry     FacebookTokenExpiry      
-        FullPhotoName	        FullPhotoName      
-        Base64PhotoString	Base64PhotoString            
-        PhotoLink               PhotoLink
-        InterestGroupLists	InterestGroupLists       
-        Country	                Country
-        NotifyPost              NotifyPost
-        NotifySMS               NotifySMS
-        FirstName               FirstName
-        LastName                LastName
-        JoinDate                JoinDate
-        CardNo
+        Printed	             Printed
+        RenewedDate          RenewedDate       
+    tmpMembershipStatusCode tmpMembershipStatusCode               
+        PointsBAL	     PointsBAL    
+        TotalPointsBAL	     TotalPointsBAL   
+        HoldingPoints        HoldingPoints
+        Remarks	             Remarks  
+    MembershipDiscount      MembershipDiscount        
+        TierCode             TierCode          
+        LoyaltyMessage	     LoyaltyMessage        
+    DollarToPointsRatio	DollarToPointsRatio        
+        IsSupplementary      IsSupplementary     
+    isBurnSupplementaryCard  isBurnSupplementaryCard      
+        PrimaryCardNo        PrimaryCardNo        
+        PrimaryRelationID    PrimaryRelationID	  
+   PrimaryCardExpiryDate     PrimaryCardExpiryDate
+   PrimaryCardEffectiveDate  PrimaryCardEffectiveDate        
+       PtsHoldingDays        PtsHoldingDays
+        Passcode             Password related to bank card for paypal
+        StoredValueBalance   StoredValueBalance      
+        Currency	        SGD      
+        LastVisitedDate	     LastVisitedDate         
+        LastVisitedOutlet    LastVisitedOutlet         
+        PointsToNextTier     PointsToNextTier      
+        NettToNextTier	     NettToNextTier       
+LuckyDrawConversionPtsUsageType  LuckyDrawConversionPtsUsageType         
+LuckyDrawConversionRate          LuckyDrawConversionRate          
+SpentQuotaIncreasementExpiredOn  SpentQuotaIncreasementExpiredOn                     
+SpentQuotaIncreasement           SpentQuotaIncreasement
+        PickupDate                    PickupDate            
+    BringFwdTierNett
+
 
 ```
 **e、Example**
@@ -180,3 +186,10 @@ Content-Type: application/json
 
 
 ```
+
+RaceCode     unknown
+PrintedDate  xsi
+tmpEffectiveDate xsi
+TierAnniversaryStartDate xsi
+TierAnniversaryEndDate xsi
+RelationID	    unkown
