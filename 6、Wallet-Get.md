@@ -14,9 +14,7 @@
 
 **c、Request parameter description**
 
-```
-parameter                description
-name                    membership's name	                   
+```                  
 ```
 **d、Response parameter description**
 
@@ -36,7 +34,10 @@ balance           balance
 ```
 Headers
 
+Headers
+
 'Accept': 'application/json'
+'Authorization': Token {token}
 
 ```
 **Response**
