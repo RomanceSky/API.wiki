@@ -17,10 +17,6 @@
 **GET** `/api/v0.1/app/member/list/HTTP/1.1`
 
 ```
-Headers:
-
-'Accept': 'application/json'
-'Content-Type': 'application/json'
 ```
 **d、Response parameter description**
 
@@ -79,6 +75,7 @@ CardLists
         EffectiveDate	     EffectiveDate      
         ExpiryDate           ExpiryDate    
         Printed	             Printed
+        PrintedDate          PrintedDate    
         RenewedDate          RenewedDate       
     tmpMembershipStatusCode tmpMembershipStatusCode               
         PointsBAL	     PointsBAL    
@@ -208,10 +205,10 @@ Content-Type: application/json
 
 
 ```
+**f、Uninclude parameter**
 
-RaceCode     unknown
-PrintedDate  xsi
-tmpEffectiveDate xsi
-TierAnniversaryStartDate xsi
-TierAnniversaryEndDate xsi
-RelationID	    unkown
+parameter                    description
+
+RaceCode                      unknown
+tmpEffectiveDate              xsi
+RelationID	             unkown
