@@ -69,28 +69,83 @@ Movement |  |外键
 
 
 
-**d、Response parameter description**
-
-```
-parameter        description
-ReturnStatus	Response status code
-ReturnMessage	Response message
-```
 **e、Example**
 
 **Request**
 
-`POST /api/v0.1/app/member/ HTTP/1.1`
-
 ```
-Headers
-
+POST /api/v1/pos/create_member/ HTTP/1.1
 Content-Type: application/json
-
-Body
+Authorization: Authorization_token
 {
-        "mobileno":18773646263,
-	"password":"lll123123",
+    "MemberLists": {
+      "MemberInfo": {
+        "MemberID": "166",
+        "Salutation": "Mr",
+        "Name": "Carson Ngoo Chan",
+        "NRIC": "12345678",
+        "Email": "carson@sd.com",
+        "Gender": "M",
+        "DOB": "1987-03-01T00:00:00",
+        "MobileNo": "12345678",
+        "NotifyPost": "false",
+        "NotifySMS": "false",
+        "FirstName": "Carson",
+        "LastName": "Ngoo Chan",
+        "InterestGroupLists": {
+          "InterestGroup": [
+            { "-Name": "Dancing" },
+            { "-Name": "Shopping" }
+          ]
+        },
+        "JoinDate": "2017-08-03T12:43:46"
+      }
+    },
+    "CardLists": {
+      "CardInfo": {
+        "CardNo": "12345678",
+        "MemberID": "166",
+        "PrintedName": "Carson Ngoo",
+        "MembershipTypeCode": "Elemember Rewards",
+        "MembershipStatusCode": "ACTIVE",
+        "IssueDate": "2017-08-03T00:00:00",
+        "EffectiveDate": "2018-03-28T00:00:00",
+        "ExpiryDate": "2019-03-27T00:00:00",
+        "Printed": "false",
+        "RenewedDate": "2018-03-28T00:00:00",
+        "PointsBAL": "0.0000",
+        "TotalPointsBAL": "0.0000",
+        "HoldingPoints": "0",
+        "MembershipDiscount": "0.0000",
+        "TierCode": "Member",
+        "IsSupplementary": "false",
+        "isBurnSupplementaryCard": "false",
+        "PtsHoldingDays": "0",
+        "CurrentNetSpent": "0.0000",
+        "Passcode": "123",
+        "StoredValueBalance": "0.0000",
+        "Currency": "SGD",
+        "PointsToNextTier": "0",
+        "NettToNextTier": "0",
+        "LuckyDrawConversionPtsUsageType": "CURRENT",
+        "CurrentRCNettSpent": "0.0000",
+        "CMCEarnedPoints": "0.0000",
+        "CRCEarnedPoints": "0.0000",
+        "CurrentTierNett": "0",
+        "CurrentTierAmt": "0",
+        "BringFwdTierNett": "0",
+        "BringFwdTierAmt": "0"
+      }
+    },
+    "MembershipMovementHistory": {
+      "Movement": {
+        "-MembershipType": "Elemember Rewards",
+        "-CardNo": "12345678",
+        "-From": "Member",
+        "-To": "Member",
+        "-ChangedOn": "2017-08-03T12:44:45"
+      }
+    }
 }
 ```
 **Response**
