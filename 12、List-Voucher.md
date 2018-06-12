@@ -1,0 +1,60 @@
+# 一、APP interface
+
+### 1、List Voucher
+
+**a、Function Description**
+
+`List a Voucher.`
+
+
+**b、Interface URL**
+
+`GET  /api/v1/Voucher/`
+
+
+**c、Request parameter description**
+
+**d、Response parameter description**
+
+```
+parameter        description
+ReturnStatus	Response status code
+ReturnMessage	Response message
+
+name                            Coupon name
+description                     Coupon content
+voucher_code                    Coupon code
+obtain_type              the method of how to get coupons（e.g Card exchange points, game grants, and active acquisition）
+expiring_date                   Voucher's expiring date
+redemption_product_id           Voucher to redeemable product,FK(Product)
+
+```
+**e、Example**
+
+**Request**
+
+`GET  /api/v1/Voucher/`
+
+```
+**Headers**
+```
+Content-Type: application/json
+Authorization: Authorization_token
+```
+**Response**
+
+`JSON`
+
+```
+{
+        "name":"Coupon name",
+	"description":"A $5 voucher",
+        "voucher_code":"C222",
+	"obtain_type":0,# 0:points redeem,1:campaign gift,2:pick up
+        "expiring_date":"1987-03-01T00:00:00",
+        "redemption_product_id":[FK]
+}
+
+```
+
+
