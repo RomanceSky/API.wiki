@@ -10,12 +10,9 @@
 
 `POST  /api/v1/pos/create_member/ HTTP/1.1`
 
-**c、Request parameter description**
-paramas   description
-
-**attributes**
+**c、Request Parameters**
 ```
-attributes          type     description
+Parameters	Description         
 
 ```
 
