@@ -40,7 +40,7 @@ Authorization: Authorization_token
 {
     "MemberLists": {
       "MemberInfo": {
-        "MemberID": "166",
+        "member_id": "166",
         "salutation": "Mr",
         "name": "Carson Ngoo Chan",
         "nric": "12345678",
@@ -59,8 +59,8 @@ Authorization: Authorization_token
     },
     "CardLists": {
       "CardInfo": {
-        "CardNo": "12345678",
-        "MemberID": "166",
+        "card_no": "12345678",
+        "member_id": "166",
         "printed_name": "Carson Ngoo",
         "membership_type_code": "Elemember Rewards",
         "membership_status_code": "ACTIVE",
