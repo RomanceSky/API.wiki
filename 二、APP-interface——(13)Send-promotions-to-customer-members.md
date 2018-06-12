@@ -42,6 +42,6 @@ Authorization: Authorization_token
 ```
 {
     "ReturnStatus": "1",
-"ReturnMessage": "SUCCESS"
+    "ReturnMessage": "SUCCESS"
 }
 ```
