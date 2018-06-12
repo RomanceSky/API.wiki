@@ -13,53 +13,58 @@
 **c、Request Parameters**
 ```        
 Parameter	                        Description                 
-Salutation	 	                Nickname of member（e.g Mr）
-Name	 	                        Name of member
+
+
+Parameter	                        Description
+salutation	 	                Nickname of member（e.g Mr）
+name	 	                        Name of member
 NRIC	 	                        Member id number
-Passport	                        Member's passport number
-Email	 	                        Member's Email(e.g carson@sd.com)
-Gender		                        Member of the gender（default=M）
-DOB	                                Date of birth                    
-MobileNo	                        Member phone number
-InterestGroupLis                    FK(InterestGroup) The foreign bond is associated with the InterestGroup
-JoinDate	                        Membership registration date and membership card generation date
-NotifyPost                          Email notification(default=false)
-NotifySMS	                        SMS notification(default=false)
-FirstName	                        Member's first name
-LastName	                        Member's last name
-CardNo	                            Member card number Member
-PrintedName                         The name of the member on the membership card
-IssueDate	                        IssueDate
-EffectiveDate	                    EffectiveDate
-ExpiryDate	                        ExpiryDate
-Printed	                            Select print or not（default=false）
-PrintedDate		                    PrintedDate
-RenewedDate	                        RenewedDate
-PointsBAL                           Points balance
-TotalPointsBAL                      Total Points balance
-HoldingPoints	                    Holding Points
-MembershipDiscount	                Membership Discount
-Remarks	                            Remarks
-TierCode	                        Member Tier Code
-IsSupplementary	                    IsSupplementary(default=false)
-isBurnSupplementary                 isBurnSupplementaryCard(default=false)
-PtsHoldingDays                  	Points Holding Days
-CurrentNetSpent                     Current net consumption
-Passcode	                        Passcode
-StoredValueBalance	                Stored Value Balance
-Currency	                       	SGD
-PointsToNextTier	                Points To Next Tier
-NettToNextTier	                    Nett To Next Tier
-LuckyDrawConversionPtsUsageType	    LuckyDrawConversionPtsUsageType
-LuckyDrawConversionRate             LuckyDrawConversionRate
-CurrentRCNettSpent	                CurrentRCNettSpent
-CMCEarnedPoints	                    CMCEarnedPoints
-CRCEarnedPoints	                    CRCEarnedPoints
-CurrentTierNett	                    CurrentTierNett
-CurrentTierAmt	                    CurrentTierAmt
-BringFwdTierNett	                BringFwdTierNett
-BringFwdTierAmt	                    BringFwdTierAmt
-MembershipMovementHistory	        Membership Movement History
+passport	                        Member's passport number
+email	 	                        Member's Email(e.g carson@sd.com)
+gender		                        Member of the gender（default=M）
+dob                                Date of birth
+mobile_no	                        Member phone number
+interest_group_list                   FK(InterestGroup) The foreign bond is associated with the InterestGroup
+join_date	                        Membership registration date and membership card generation date
+notify_post                          Email notification(default=false)
+notify_SMS	                        SMS notification(default=false)
+first_name	                        Member's first name
+last_name	                        Member's last name
+card_no(foreign key(card.id))	         Member card number Member
+    Parameter	                         Description
+    printed_name                         The name of the member on the membership card
+    membership_type_code	         MembershipTypeCode
+    MembershipStatusCode	         MembershipStatusCode
+    IssueDate	                         IssueDate
+    EffectiveDate	                 EffectiveDate
+    ExpiryDate	                         ExpiryDate
+    Printed	                         Select print or not（default=false）
+    PrintedDate		                 PrintedDate
+    RenewedDate	                         RenewedDate
+    PointsBAL                            Points balance
+    TotalPointsBAL                       Total Points balance
+    HoldingPoints	                 Holding Points
+    MembershipDiscount	                 Membership Discount
+    Remarks	                         Remarks
+    TierCode	                         Member Tier Code
+    IsSupplementary	                 IsSupplementary(default=false)
+    IsBurnSupplementary                  IsBurnSupplementaryCard(default=false)
+    PtsHoldingDays                  	 Points Holding Days
+    CurrentNetSpent                      Current net consumption
+    Passcode	                         Passcode
+    StoredValueBalance	                 Stored Value Balance
+    Currency	                       	Currency
+    PointsToNextTier	                Points To Next Tier
+    NettToNextTier	                    Nett To Next Tier
+    LuckyDrawConversionPtsUsageType	    LuckyDrawConversionPtsUsageType
+    LuckyDrawConversionRate             LuckyDrawConversionRate
+    CurrentRCNettSpent	                CurrentRCNettSpent
+    CMCEarnedPoints	                    CMCEarnedPoints
+    CRCEarnedPoints	                    CRCEarnedPoints
+    CurrentTierNett	                    CurrentTierNett
+    CurrentTierAmt	                    CurrentTierAmt
+    BringFwdTierNett	                BringFwdTierNett
+    BringFwdTierAmt	                    BringFwdTierAmt
 ```
 **d、Response parameter description**
 ```
