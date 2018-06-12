@@ -33,7 +33,7 @@ msg	   string   Response message
 ```
 Content-Type: application/json
 Authorization: Authorization_token
-
+```
 **Response**
 
 `JSON`
