@@ -24,11 +24,11 @@ msg	   string   Response message
 
 **e、Example**
 
-(1)**Request**
+**Request**
 
 `GET /api/v1/pos/enquiry_member/HTTP/1.1`
 
-**Headers**
+`Headers`
 
 ```
 Content-Type: application/json
@@ -36,9 +36,9 @@ Authorization: Authorization_token
 ```
 
 
-(2)**Response**
+**Response**
 
-**JSON**
+`JSON`
 
 ```
 {
