@@ -98,20 +98,13 @@ Authorization: Authorization_token
         "gender": "M",
         "dob": "1987-03-01T00:00:00",
         "mobile_no": "12345678",
-        "interest_group_list": "false",
+        "interest_group_list": [{FK}],
         "join_date": "2017-08-03T12:43:46",
         "notify_post": false,
         "notify_SMS": false,
         "first_name": "Li",
         "last_name": "Bing",
-        "InterestGroupLists": {
-          "InterestGroup": [
-            { "-Name": "Dancing" },
-            { "-Name": "Shopping" }
-          ]
-        },
-        "JoinDate": "2017-08-03T12:43:46"
-      }
+          }
     },
     "CardLists": {
       "CardInfo": {
