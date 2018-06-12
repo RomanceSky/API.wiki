@@ -11,9 +11,57 @@
 `POST  /api/v1/pos/create_member/ HTTP/1.1`
 
 **c、Request Parameters**
-```
-Parameters	Description         
-
+```        
+Parameter	                        Description
+IndividualPosition                  The member's individual  position
+Membership_id                       Foreign Key(Membership.id)
+Salutation	 	                    Nickname of member（e.g Mr）
+Name	 	                        Name of member
+NRIC	 	                        Member id number
+Passport	                        Member's passport number
+Email	 	                        Member's Email(e.g carson@sd.com)
+Gender		                        Member of the gender（default=M）
+DOB	                                Date of birth                    
+MobileNo	                        Member phone number
+InterestGroupLis                    FK(InterestGroup) The foreign bond is associated with the InterestGroup
+JoinDate	                        Membership registration date and membership card generation date
+NotifyPost                          Email notification(default=false)
+NotifySMS	                        SMS notification(default=false)
+FirstName	                        Member's first name
+LastName	                        Member's last name
+CardNo	                            Member card number Member
+PrintedName                         The name of the member on the membership card
+IssueDate	                        IssueDate
+EffectiveDate	                    EffectiveDate
+ExpiryDate	                        ExpiryDate
+Printed	                            Select print or not（default=false）
+PrintedDate		                    PrintedDate
+RenewedDate	                        RenewedDate
+PointsBAL                           Points balance
+TotalPointsBAL                      Total Points balance
+HoldingPoints	                    Holding Points
+MembershipDiscount	                Membership Discount
+Remarks	                            Remarks
+TierCode	                        Member Tier Code
+IsSupplementary	                    IsSupplementary(default=false)
+isBurnSupplementary                 isBurnSupplementaryCard(default=false)
+PtsHoldingDays                  	Points Holding Days
+CurrentNetSpent                     Current net consumption
+Passcode	                        Passcode
+StoredValueBalance	                Stored Value Balance
+Currency	                       	SGD
+PointsToNextTier	                Points To Next Tier
+NettToNextTier	                    Nett To Next Tier
+LuckyDrawConversionPtsUsageType	    LuckyDrawConversionPtsUsageType
+LuckyDrawConversionRate             LuckyDrawConversionRate
+CurrentRCNettSpent	                CurrentRCNettSpent
+CMCEarnedPoints	                    CMCEarnedPoints
+CRCEarnedPoints	                    CRCEarnedPoints
+CurrentTierNett	                    CurrentTierNett
+CurrentTierAmt	                    CurrentTierAmt
+BringFwdTierNett	                BringFwdTierNett
+BringFwdTierAmt	                    BringFwdTierAmt
+MembershipMovementHistory	        Membership Movement History
 ```
 
 **e、Example**
