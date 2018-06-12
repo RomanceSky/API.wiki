@@ -4,7 +4,7 @@
 
 **a、Function Description**
 
-`Create a member.`
+`Create a member to log in `
 
 
 **b、Interface URL**
