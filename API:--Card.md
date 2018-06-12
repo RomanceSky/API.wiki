@@ -100,8 +100,8 @@ Authorization: Authorization_token
 {
     "ReturnStatus": "1",
     "ReturnMessage": "SUCCESS",
-[
-    {
+    [
+      {
         "id": 2,
         "member": [
             {
