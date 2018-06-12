@@ -35,7 +35,6 @@ redemption_product_id           Voucher to redeemable product,FK(Product)
 
 `GET  /api/v1/Voucher/`
 
-```
 **Headers**
 ```
 Content-Type: application/json
