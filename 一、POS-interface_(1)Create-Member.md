@@ -75,17 +75,80 @@ msg	   string   Response message
 
 **Request**
 
-`PUT /api/v0.1/app/recharge_record/HTTP/1.1`
+`POST /api/v1/pos/create_member/ HTTP/1.1`
+
+**Headers**
 
 ```
-Headers
+Content-Type: application/json
+Authorization: Authorization_token
+```
 
-'Accept': 'application/json'
-'Authorization': Token {token}
-
-{   
-    "recharge_money": "11",   
+**JSON**
+```
+{
+    "MemberLists": {
+      "MemberInfo": {
+        "MemberID": "166",
+        "Salutation": "Mr",
+        "Name": "Carson Ngoo Chan",
+        "NRIC": "12345678",
+        "Email": "carson@sd.com",
+        "Gender": "M",
+        "DOB": "1987-03-01T00:00:00",
+        "MobileNo": "12345678",
+        "NotifyPost": "false",
+        "NotifySMS": "false",
+        "FirstName": "Carson",
+        "LastName": "Ngoo Chan",
+        "InterestGroupLists": {
+          "InterestGroup": [
+            { "-Name": "Dancing" },
+            { "-Name": "Shopping" }
+          ]
+        },
+        "JoinDate": "2017-08-03T12:43:46"
+      }
+    },
+    "CardLists": {
+      "CardInfo": {
+        "CardNo": "12345678",
+        "MemberID": "166",
+        "PrintedName": "Carson Ngoo",
+        "MembershipTypeCode": "Elemember Rewards",
+        "MembershipStatusCode": "ACTIVE",
+        "IssueDate": "2017-08-03T00:00:00",
+        "EffectiveDate": "2018-03-28T00:00:00",
+        "ExpiryDate": "2019-03-27T00:00:00",
+        "Printed": "false",
+        "RenewedDate": "2018-03-28T00:00:00",
+        "PointsBAL": "0.0000",
+        "TotalPointsBAL": "0.0000",
+        "HoldingPoints": "0",
+        "MembershipDiscount": "0.0000",
+        "TierCode": "Member",
+        "IsSupplementary": "false",
+        "isBurnSupplementaryCard": "false",
+        "PtsHoldingDays": "0",
+        "CurrentNetSpent": "0.0000",
+        "Passcode": "123",
+        "StoredValueBalance": "0.0000",
+        "Currency": "SGD",
+        "PointsToNextTier": "0",
+        "NettToNextTier": "0",
+        "LuckyDrawConversionPtsUsageType": "CURRENT",
+        "CurrentRCNettSpent": "0.0000",
+        "CMCEarnedPoints": "0.0000",
+        "CRCEarnedPoints": "0.0000",
+        "CurrentTierNett": "0",
+        "CurrentTierAmt": "0",
+        "BringFwdTierNett": "0",
+        "BringFwdTierAmt": "0"
+      }
+    },
+     }
 }
+
 ```
 **Response**
 
@@ -93,9 +156,9 @@ Headers
 Content-Type: application/json
 {
     "ReturnStatus": "1",
-    "ReturnMessage": "SUCCESS"
-    "recharge_money": "13",   
-        
+    "ReturnMessage": "SUCCESS",
+    "RequestTime": "20180524123841",
+    "ResponseTime": "20180524123841"
 }
 
 
