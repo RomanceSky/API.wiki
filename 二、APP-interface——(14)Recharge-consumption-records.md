@@ -43,8 +43,8 @@ Authorization: Authorization_token
 {
     "ReturnStatus": "1",
     "ReturnMessage": "SUCCESS",
-"total_recharge_amount": 1000,
-"total_consumption_amount": 1000
+    "total_recharge_amount": 1000,
+    "total_consumption_amount": 1000
 }
 
 ```
