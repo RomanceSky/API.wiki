@@ -77,14 +77,14 @@ msg	   string   Response message
 
 `POST /api/v1/pos/create_member/ HTTP/1.1`
 
-**Headers**
+`Headers`
 
 ```
 Content-Type: application/json
 Authorization: Authorization_token
 ```
 
-**JSON**
+`JSON`
 ```
 {
     "MemberLists": {
@@ -151,8 +151,9 @@ Authorization: Authorization_token
 ```
 **Response**
 
+`JSON`
+
 ```
-Content-Type: application/json
 {
     "ReturnStatus": "1",
     "ReturnMessage": "SUCCESS",
