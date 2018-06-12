@@ -1,6 +1,6 @@
 # 一、APP interface
 
-### 1、Create Member
+### 1、Create Voucher
 
 **a、Function Description**
 
@@ -29,31 +29,50 @@ redemption_product_id           Voucher to redeemable product,FK(Product)
 parameter        description
 ReturnStatus	Response status code
 ReturnMessage	Response message
+
+name                            Coupon name
+description                     Coupon content
+voucher_code                    Coupon code
+obtain_type              the method of how to get coupons（e.g Card exchange points, game grants, and active acquisition）
+expiring_date                   Voucher's expiring date
+redemption_product_id           Voucher to redeemable product,FK(Product)
+
 ```
 **e、Example**
 
 **Request**
 
-`POST /api/v0.1/app/member/ HTTP/1.1`
+`POST  /api/v1/Voucher/`
 
 ```
-Headers
-
+**Headers**
+```
 Content-Type: application/json
+Authorization: Authorization_token
+```
+`JSON`
 
-Body
 {
-        "mobileno":18773646263,
-	"password":"lll123123",
+        "name":"Coupon name",
+	"description":"A $5 voucher",
+        "voucher_code":"C222",
+	"obtain_type":0,# 0:points redeem,1:campaign gift,2:pick up
+        "expiring_date":"1987-03-01T00:00:00",
+        "redemption_product_id":[FK]
 }
 ```
 **Response**
 
+`JSON`
+
 ```
-Content-Type: application/json
 {
-    "ReturnStatus": "1",
-    "ReturnMessage": "SUCCESS",
+        "name":"Coupon name",
+	"description":"A $5 voucher",
+        "voucher_code":"C222",
+	"obtain_type":0,# 0:points redeem,1:campaign gift,2:pick up
+        "expiring_date":"1987-03-01T00:00:00",
+        "redemption_product_id":[FK]
 }
 
 ```
