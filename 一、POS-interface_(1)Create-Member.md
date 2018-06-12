@@ -12,9 +12,6 @@
 
 **c、Request Parameters**
 ```        
-Parameter	                        Description                 
-
-
 Parameter	                        Description
 salutation	 	                Nickname of member（e.g Mr）
 name	 	                        Name of member
