@@ -12,10 +12,8 @@
 
 **c、Request Parameters**
 ```        
-Parameter	                        Description
-IndividualPosition                  The member's individual  position
-Membership_id                       Foreign Key(Membership.id)
-Salutation	 	                    Nickname of member（e.g Mr）
+Parameter	                        Description                 
+Salutation	 	                Nickname of member（e.g Mr）
 Name	 	                        Name of member
 NRIC	 	                        Member id number
 Passport	                        Member's passport number
