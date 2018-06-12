@@ -8,7 +8,7 @@
 
 **b、Interface URL**
 
-`GET /api/v1/membership/?id=166&name=Chan HTTP/1.1`
+`GET /api/v1/membership/?id=166&name=Chan`
 
 **c、Request Parameters**
 ```        
@@ -27,7 +27,7 @@ msg	   string   Response message
 
 **Request**
 
-`GET /api/v1/membership/?id=166&name=Chan HTTP/1.1`
+`GET /api/v1/membership/?id=166&name=Chan`
 
 `Headers`
 ```
