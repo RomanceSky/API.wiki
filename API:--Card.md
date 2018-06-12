@@ -97,6 +97,9 @@ Authorization: Authorization_token
 `JSON`
 
 ```
+{
+    "ReturnStatus": "1",
+    "ReturnMessage": "SUCCESS",
 [
     {
         "id": 2,
@@ -267,4 +270,5 @@ Authorization: Authorization_token
         "extended_tier_anniversary_end_date": null
     }
 ]
+}
 ```
