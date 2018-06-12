@@ -24,9 +24,9 @@ msg	   string   Response message
 
 **e、Example**
 
-**Request**
+(1)**Request**
 
-`POST /api/v1/pos/enquiry_member/HTTP/1.1`
+`GET /api/v1/pos/enquiry_member/HTTP/1.1`
 
 **Headers**
 
@@ -36,7 +36,7 @@ Authorization: Authorization_token
 ```
 
 
-**Response**
+(2)**Response**
 
 **JSON**
 
