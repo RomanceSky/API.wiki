@@ -152,6 +152,68 @@ extended_tier_anniversary_end_date              extended_tier_anniversary_end_da
 Content-Type: application/json
 Authorization: Authorization_token
 ```
+`JSON`
+```
+{
+        "member_id": FK,
+        "card_no": null,
+        "printed_name": null,
+        "membership_type_code": null,
+        "membership_status_code": null,
+        "membership_photo": null,
+        "issue_date": null,
+        "effective_date": null,
+        "expiry_date": null,
+        "printed": null,
+        "printed_date": null,
+        "renewed_date": null,
+        "tmp_effective_date": null,
+        "tmp_expiry_date": null,
+        "tmp_membership_status_code": null,
+        "points_bal": null,
+        "total_points_bal": null,
+        "holding_points": null,
+        "remarks": null,
+        "membership_discount": null,
+        "tier_code": null,
+        "tier_anniversary_start_date": null,
+        "tier_anniversary_end_date": null,
+        "loyalty_message": null,
+        "dollar_to_points_ratio": null,
+        "is_supplementary": null,
+        "is_burn_supplementary": null,
+        "relation_id": null,
+        "primary_card_no": null,
+        "primary_relation_id": null,
+        "primary_card_expiry_date": null,
+        "primary_card_effective_date": null,
+        "pts_holding_days": null,
+        "current_net_spent": null,
+        "pass_code": null,
+        "stored_value_balance": null,
+        "currency": null,
+        "last_visited_date": null,
+        "last_visited_outlet": null,
+        "points_to_next_tier": null,
+        "nett_to_next_tier": null,
+        "lucky_draw_conversion_pts_usage_type": null,
+        "lucky_draw_conversion_rate": null,
+        "spent_quota_increasement": null,
+        "spent_quota_increasement_expired_on": null,
+        "pickup_date": null,
+        "pickup_by": null,
+        "current_rcnett_spent": null,
+        "cmc_earned_points": null,
+        "crc_earned_points": null,
+        "current_tier_nett": null,
+        "current_tier_amt": null,
+        "bring_fwd_tier_nett": null,
+        "bring_fwd_tier_amt": null,
+        "bring_fwd_tier_expiry": null,
+        "bring_fwd_tier_start_date": null,
+        "extended_tier_anniversary_end_date": null
+    }
+```
 
 **Response**
 
