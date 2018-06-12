@@ -15,7 +15,7 @@
 Parameter	                        Description
 salutation	 	                Nickname of member（e.g Mr）
 name	 	                        Name of member
-NRIC	 	                        Member id number
+nric	 	                        Member id number
 passport	                        Member's passport number
 email	 	                        Member's Email(e.g carson@sd.com)
 gender		                        Member of the gender（default=M）
@@ -31,37 +31,37 @@ card_no(foreign key(card.id))	         Member card number Member
     Parameter	                         Description
     printed_name                         The name of the member on the membership card
     membership_type_code	         MembershipTypeCode
-    MembershipStatusCode	         MembershipStatusCode
-    IssueDate	                         IssueDate
-    EffectiveDate	                 EffectiveDate
-    ExpiryDate	                         ExpiryDate
-    Printed	                         Select print or not（default=false）
-    PrintedDate		                 PrintedDate
-    RenewedDate	                         RenewedDate
-    PointsBAL                            Points balance
-    TotalPointsBAL                       Total Points balance
-    HoldingPoints	                 Holding Points
-    MembershipDiscount	                 Membership Discount
-    Remarks	                         Remarks
-    TierCode	                         Member Tier Code
-    IsSupplementary	                 IsSupplementary(default=false)
-    IsBurnSupplementary                  IsBurnSupplementaryCard(default=false)
-    PtsHoldingDays                  	 Points Holding Days
-    CurrentNetSpent                      Current net consumption
-    Passcode	                         Passcode
-    StoredValueBalance	                 Stored Value Balance
-    Currency	                       	Currency
-    PointsToNextTier	                Points To Next Tier
-    NettToNextTier	                    Nett To Next Tier
-    LuckyDrawConversionPtsUsageType	    LuckyDrawConversionPtsUsageType
-    LuckyDrawConversionRate             LuckyDrawConversionRate
-    CurrentRCNettSpent	                CurrentRCNettSpent
-    CMCEarnedPoints	                    CMCEarnedPoints
-    CRCEarnedPoints	                    CRCEarnedPoints
-    CurrentTierNett	                    CurrentTierNett
-    CurrentTierAmt	                    CurrentTierAmt
-    BringFwdTierNett	                BringFwdTierNett
-    BringFwdTierAmt	                    BringFwdTierAmt
+    membership_status_code	         MembershipStatusCode
+    issue_date	                         IssueDate
+    effective_date	                 EffectiveDate
+    expiry_date	                         ExpiryDate
+    printed	                         Select print or not（default=false）
+    printed_date		                 PrintedDate
+    renewed_date	                         RenewedDate
+    points_bal                           Points balance
+    total_points_bal                      Total Points balance
+    holding_points	                 Holding Points
+    membership_discount	                 Membership Discount
+    remarks	                         Remarks
+    tier_code	                         Member Tier Code
+    is_supplementary	                 IsSupplementary(default=false)
+    is_burn_supplementary                  IsBurnSupplementaryCard(default=false)
+    pts_holding_days                  	 Points Holding Days
+    current_net_spent                      Current net consumption
+    pass_code	                         Passcode
+    stored_value_balance	                 Stored Value Balance
+    currency	                       	Currency
+    points_to_next_tier	                Points To Next Tier
+    nett_to_next_tier	                    Nett To Next Tier
+    lucky_draw_conversion_pts_usage_type	    LuckyDrawConversionPtsUsageType
+    lucky_draw_conversion_rate             LuckyDrawConversionRate
+    current_RCnett_spent	                CurrentRCNettSpent
+    cmc_earned_points	                    CMCEarnedPoints
+    crc_earned_points	                    CRCEarnedPoints
+    current_tier_nett	                    CurrentTierNett
+    current_tier_amt	                    CurrentTierAmt
+    bring_fwd_tier_nett	                BringFwdTierNett
+    bring_fwd_tier_amt	                    BringFwdTierAmt
 ```
 **d、Response parameter description**
 ```
