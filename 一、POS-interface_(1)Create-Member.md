@@ -55,7 +55,7 @@ card_no(foreign key(card.id))	         Member card number Member
     nett_to_next_tier	                    Nett To Next Tier
     lucky_draw_conversion_pts_usage_type	    LuckyDrawConversionPtsUsageType
     lucky_draw_conversion_rate             LuckyDrawConversionRate
-    current_RCnett_spent	                CurrentRCNettSpent
+    current_rcnett_spent	                CurrentRCNettSpent
     cmc_earned_points	                    CMCEarnedPoints
     crc_earned_points	                    CRCEarnedPoints
     current_tier_nett	                    CurrentTierNett
