@@ -63,7 +63,7 @@ BringFwdTierNett	                BringFwdTierNett
 BringFwdTierAmt	                    BringFwdTierAmt
 MembershipMovementHistory	        Membership Movement History
 ```
-**d、Response parameter description	**
+**d、Response parameter description**
 ```
 Parameter  Type	     Description
 ret	   int      Response status code
