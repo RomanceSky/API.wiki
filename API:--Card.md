@@ -4,7 +4,7 @@
 
 **a、Function Description**
 
-`Create a member card`
+`Create a membership card when creating a member`
 
 **b、Interface URL**
 
@@ -17,9 +17,66 @@ Parameter	                        Description
 
 **d、Response parameter description**
 ```
-Parameter  Type	     Description
-ret	   int      Response status code
-msg	   string   Response message
+Parameter               Type	                Description
+ret	                int                     Response status code
+msg	                string                  Response message
+member                ForeignKey(Member)
+card_no                                         Member card number Member
+printed_name                                    The name of the member card
+membership_type_code                            Member type code
+membership_status_code                          Member status code
+membership_photo                                Member photo
+issue_date                                      Issue date
+effective_date                                  Effective Date
+expiry_date                                     Expiry Date
+printed                                         printed
+printed_date                                    Printed Date
+renewed_date                                    Renewed Date
+tmp_effective_date                              Tmp Effective Date
+tmp_expiry_date                                 Tmp Expiry Date
+tmp_membership_status_code                      Tmp Membership Status Code
+points_bal                                      Points Bal
+total_points_bal                                Total_Points Bal
+holding_points                                  Holding Points
+remarks                                         Remarks
+membership_discount                             Membership Discount
+tier_code                                       Tier Code
+tier_anniversary_start_date                     Tier Anniversary Start Date
+tier_anniversary_end_date                       Tier Anniversary End Date
+loyalty_message                                 Loyalty Message
+dollar_to_points_ratio                          Dollar to Points Ratio
+is_supplementary                                Is Supplementary
+is_burn_supplementary                           Is Burn Supplementary
+relation_id                                     Relation Id
+primary_card_no                                 Primary Card No
+primary_relation_id                             Primary Relation Id
+primary_card_expiry_date                        Primary Card Expiry Date
+primary_card_effective_date                     Primary Card Effective Date
+pts_holding_days                                Pts Holding Days
+current_net_spent                               Current Net Spent
+pass_code                                       Pass Code
+stored_value_balance                            Stored Value Balance
+currency                                        Currency
+last_visited_date                               Last Visited Date
+last_visited_outlet                             Last Visited Outlet
+points_to_next_tier                             Points To Next Tier
+nett_to_next_tier                               Nett To Next Tier
+lucky_draw_conversion_pts_usage_type            Lucky Draw Conversion Pts Usage Type
+lucky_draw_conversion_rate                      Lucky Draw Conversion Rate
+spent_quota_increasement                        Spent Quota Increasement
+spent_quota_increasement_expired_on             Spent Quota Increasement Expired On
+pickup_date                                     Pickup Date
+pickup_by                                       Pickup By
+current_rcnett_spent                            current_rcnett_spent
+cmc_earned_points                               cmc_earned_points
+crc_earned_points                               crc_earned_points
+current_tier_nett                               current_tier_nett
+current_tier_amt                                current_tier_amt
+bring_fwd_tier_nett                             bring_fwd_tier_nett
+bring_fwd_tier_amt                              bring_fwd_tier_amt
+bring_fwd_tier_expiry                           bring_fwd_tier_expiry
+bring_fwd_tier_start_date                       bring_fwd_tier_start_date
+extended_tier_anniversary_end_date              extended_tier_anniversary_end_date
 
 ```
 
