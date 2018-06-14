@@ -15,7 +15,6 @@
 **c、Request parameter description**
 
 ```
-parameter                description
 recharge_money          recharge money
 ```
 **d、Response parameter description**
